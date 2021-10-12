@@ -17,7 +17,7 @@ Wir haben uns dazu entschieden Java Version  Java SE 17 (LTS) als Sprache zu neh
 ### Optimisierung
 Statt jederzeit die ganze Map zu Übertragen kann auch nur ein ausschnitt Übertragen werden.
 
-![](https://github.zhaw.ch/hirsceva/ServerlessGame/blob/main/Optimisierung.png)
+![](https://github.com/hiddenmind3/ServerlessGame/blob/main/Optimisierung.png)
 
 Zudem soll auch nicht alles sofort in und aus der DB geschrieben werden da dies eine sehr teure operation ist. Es soll alles in der Funktion gespeichert werden und erst wenn diese keine Daten mehr hat soll auf die DB zugegriffen werden.
 
