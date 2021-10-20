@@ -16,3 +16,7 @@ Bis zum nächsten Meeting werden wir messen wie lange eine Funktion erhalten ble
 
 ## ...
 Kosten pro Spiel / Spieler ausrechnen
+
+# Anderes
+Meetings alle 2 Wochen vor Ort
+
