@@ -9,9 +9,6 @@ In dieser Projektarbeit soll deshalb ein prototypisches Echtzeit-Spiel entwickel
 
 Für diese PA ist eine Zweitbetreuung durch Jesse Donklervliet vorgesehen, der bereits Minecraft-Spiele auf serverlosen Architekturen untersucht hat und dadurch wertvolle Hinweise geben kann. https://atlarge-research.com/opencraft
 
-## Anderes
-Meetings alle 2 Wochen vor Ort
-
 
 
 
